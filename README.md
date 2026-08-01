@@ -26,9 +26,6 @@ The model integrates:
 .
 ├── notebooks/
 │   └── OncoQSP_Tox_Dose_Schedule_Optimisation.ipynb
-├── manuscript/
-│   ├── OncoQSP_Tox_Manuscript.docx
-│   └── OncoQSP_Tox_Manuscript.pdf
 ├── figures/
 │   ├── OncoQSP_Tox_Framework.png
 │   └── OncoQSP_Tox_Validation.png
