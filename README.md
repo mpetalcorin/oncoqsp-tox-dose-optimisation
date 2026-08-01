@@ -59,7 +59,7 @@ This project is an educational and portfolio demonstration of a model-informed d
 
 ## Citation
 
-Petalcorin, M. I. R. (2026). *OncoQSP-Tox: Mechanistic dose and schedule optimisation in DNA-repair-deficient cancer* [Computational model and software].
+Petalcorin, M. I. R. (2026). *OncoQSP-Tox: Mechanistic dose and schedule optimisation in DNA-repair-deficient cancer*. https://github.com/mpetalcorin/oncoqsp-tox-dose-optimisation.
 
 ## Author
 
